@@ -1,0 +1,23 @@
+.about {
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    color: #004080; /* Change to your brand color */
+}
+h2 {
+    margin-top: 20px;
+    color: #007bff; /* Change to your brand color */
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+.team {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    }
+.team-member {
+    margin: 0 20px;
+}
